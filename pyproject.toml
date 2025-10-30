@@ -1,5 +1,5 @@
 [project]
-name = "redis-mcp-server"
+name = "iflow-mcp_mcp-redis"
 version = "0.3.4"
 description = "Redis MCP Server - Model Context Protocol server for Redis"
 readme = "README.md"
@@ -39,12 +39,8 @@ Repository = "https://github.com/redis/mcp-redis"
 Issues = "https://github.com/redis/mcp-redis/issues"
 
 [build-system]
-requires = ["uv_build>=0.8.3,<0.10.0"]
-build-backend = "uv_build"
-
-[tool.uv.build-backend]
-module-name = "src"
-module-root = "."
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
 
 # Security configuration for bandit
 [tool.bandit]
